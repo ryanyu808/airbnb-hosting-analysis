@@ -36,6 +36,8 @@ h2 { margin-block: .65rem 1rem; font: 500 clamp(2rem, 4vw, 3.05rem)/1.06 Georgia
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; margin-top: 1.8rem; }
 .button { display: inline-flex; align-items: center; gap: .65rem; padding: .75rem 1rem; background: var(--light); color: var(--dark); text-decoration: none; font-weight: 700; }
 .button:hover { background: var(--pale); }
+.button-outline { background: transparent; color: var(--light); box-shadow: inset 0 0 0 1px #6b8476; }
+.button-outline:hover { background: #294438; }
 .secondary { color: var(--pale); }
 .scope { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--border); padding-block: 1.8rem; }
 .scope div { padding-inline: clamp(10px, 3vw, 34px); }
