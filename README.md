@@ -2,7 +2,7 @@
 
 A collaborative analytics case study of Los Angeles-area short-term rentals. We compared amenities associated with a listing’s lifetime guest rating of 4.8 or higher with amenities associated with recorded Superhost status.
 
-[Read the case study](https://ryanyu808.github.io/airbnb-hosting-analysis/) · [View the slide deck](docs/airbnb-hosting-analysis.pdf) · [Read the methods and full results](METHODS.md)
+[Read the case study](https://ryanyu808.github.io/airbnb-hosting-analysis/) · [View the slide deck](docs/airbnb-hosting-analysis.pdf) · [Open the Jupyter notebook](airbnb-hosting-analysis.ipynb) · [Read the methods and full results](METHODS.md)
 
 ## What we found
 
@@ -17,6 +17,7 @@ The study used an observational snapshot. The results describe adjusted associat
 
 | File | Contents |
 | --- | --- |
+| [airbnb-hosting-analysis.ipynb](airbnb-hosting-analysis.ipynb) | Executed walkthrough of the full analysis using repository aggregates |
 | [METHODS.md](METHODS.md) | Source provenance, cohort definitions, all seven paired results, limitations, and the pilot design |
 | [analyze.py](analyze.py) | Feature construction, regression, bootstrap intervals, and sensitivity checks |
 | [results/](results/) | Aggregate analysis outputs, review themes, and source file fingerprints |
