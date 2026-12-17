@@ -1,0 +1,7 @@
+theme,regex
+Quiet,\b(?:quiet|peaceful|tranquil)\b
+Equipped,\b(?:well[ -]stocked|fully[ -]stocked|well[ -]equipped|fully[ -]equipped)\b
+Bed,\b(?:comfortable (?:bed|mattress)|comfy bed|slept well)\b
+Details,\b(?:thoughtful|little touches|nice touches|personal touches|attention to detail)\b
+Instructions,\b(?:clear instructions|detailed instructions|easy[ -]to[ -]follow instructions|helpful directions)\b
+Local tips,\b(?:local (?:tips|recommendations)|great recommendations|helpful tips|guidebook)\b

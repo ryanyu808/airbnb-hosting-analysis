@@ -1,0 +1,5 @@
+stage,n,superhosts,other_hosts,high_rating,low_rating,missing_rating
+All selected hosts,20912,7213,13699,12350,3684,4878
+Recent reviews >=5,7112,4928,2184,5716,1396,0
+Also lifetime reviews >=10,6539,4761,1778,5322,1217,0
+Also rating observed (paired models),6539,4761,1778,5322,1217,0

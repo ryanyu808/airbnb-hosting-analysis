@@ -1,0 +1,64 @@
+{
+  "source": [
+    {
+      "role": "listings",
+      "file": "listings (1).csv(2).gz",
+      "sha256": "83de2cb0188c058a839cc0533bef3d2725b59c51ac7e83c049dc2e2c69edf1bf",
+      "bytes": 26795298
+    },
+    {
+      "role": "duplicate",
+      "file": "listings (2).csv(2).gz",
+      "sha256": "83de2cb0188c058a839cc0533bef3d2725b59c51ac7e83c049dc2e2c69edf1bf",
+      "bytes": 26795298
+    },
+    {
+      "role": "calendar",
+      "file": "calendar.csv(3).gz",
+      "sha256": "7dc739fd1e2b1bd03157a178c8476fafaf5a1ace6e50f1cb8e9e4739f257fe37",
+      "bytes": 38613443
+    },
+    {
+      "role": "reviews",
+      "file": "reviews.csv(3).gz",
+      "sha256": "37dab84f012073b65d136a860c05cb0805240b8dd45568b00696a158b9627593",
+      "bytes": 207195556
+    }
+  ],
+  "listing_n": 43781,
+  "host_n": 20912,
+  "badge_hosts": 7213,
+  "badge_listings": 16917,
+  "calendar_rows": 15980081,
+  "review_rows": 1890200,
+  "exact_amenity_strings": 10119,
+  "sample_n": 20912,
+  "calendar_excluded": 0,
+  "date_start": "2025-09-16",
+  "date_end": "2026-09-16",
+  "selected_missing": {
+    "accommodates": 0,
+    "bedrooms": 53,
+    "hosts_time_as_host_years": 0,
+    "portfolio": 0,
+    "minimum_nights": 10,
+    "amenity_count": 0,
+    "rating": 4878,
+    "number_of_reviews": 0,
+    "host_response_rate": 20912,
+    "host_acceptance_rate": 20912,
+    "host_since": 20912,
+    "room_type": 0,
+    "property_type": 0,
+    "neighbourhood_cleansed": 0
+  },
+  "selected_recent_vs_ltm_mismatches": 912,
+  "selected_rating_without_reviews": 0,
+  "versions": {
+    "python": "3.12.14",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sklearn": "1.8.0"
+  }
+}

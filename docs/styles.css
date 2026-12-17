@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  --ink: #192f2a;
+  --muted: #476057;
+  --dark: #152d26;
+  --cream: #f6f3e9;
+  --light: #fff9eb;
+  --pale: #d1dfcb;
+  --teal: #347966;
+  --rust: #a04c34;
+  --border: #ccd8cb;
+  accent-color: var(--teal);
+  font-family: "Aptos", system-ui, sans-serif;
+  background: var(--cream);
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .23em; }
+a:focus-visible { outline: 3px solid #c67b5b; outline-offset: 5px; }
+figure, dl, dd, p, h1, h2 { margin: 0; }
+.shell { width: min(1160px, calc(100% - 96px)); margin-inline: auto; }
+.hero { background: var(--dark); color: var(--light); }
+.nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 1rem; border-bottom: 1px solid #4c6659; }
+.nav a { text-decoration: none; }
+.nav a:hover { text-decoration: underline; }
+.nav div { display: flex; gap: clamp(1rem, 4vw, 2.25rem); }
+.wordmark { font-weight: 720; }
+.intro { display: grid; grid-template-columns: 1.38fr .82fr; gap: clamp(28px, 5vw, 76px); align-items: end; padding-block: 75px 82px; }
+.intro-copy { padding: 0 0 .3rem 1.5rem; border-left: 1px solid #4c6659; }
+.intro p:not(.eyebrow) { max-width: 52ch; color: var(--pale); font-size: 1.14rem; line-height: 1.62; }
+.eyebrow { font-size: .75rem; font-weight: 760; letter-spacing: .11em; color: var(--teal); }
+.hero .eyebrow { color: #e7a38a; }
+h1 { max-width: 14ch; margin: 1rem 0 0; font: 500 clamp(2.65rem, 5.8vw, 5.2rem)/1 Georgia, serif; letter-spacing: -.05em; }
+h2 { margin-block: .65rem 1rem; font: 500 clamp(2rem, 4vw, 3.05rem)/1.06 Georgia, serif; letter-spacing: -.04em; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.2rem; margin-top: 1.8rem; }
+.button { display: inline-flex; align-items: center; gap: .65rem; padding: .75rem 1rem; background: var(--light); color: var(--dark); text-decoration: none; font-weight: 700; }
+.button:hover { background: var(--pale); }
+.secondary { color: var(--pale); }
+.scope { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--border); padding-block: 1.8rem; }
+.scope div { padding-inline: clamp(10px, 3vw, 34px); }
+.scope div:first-child { padding-left: 0; }
+.scope div + div { border-left: 1px solid var(--border); }
+.scope dt { font-size: clamp(1.5rem, 4vw, 2.65rem); font-weight: 720; letter-spacing: -.06em; }
+.scope dd { margin-top: .3em; color: var(--muted); }
+.section { display: grid; grid-template-columns: .8fr 1.2fr; align-items: start; gap: clamp(25px, 7vw, 90px); padding-block: clamp(40px, 7vw, 83px); border-bottom: 1px solid var(--border); }
+.section-copy > p:not(.eyebrow), .takeaways article > p:not(.eyebrow), footer p { line-height: 1.65; color: var(--muted); }
+.exhibit { background: #e8eee5; border: 1px solid #d3e1d3; padding: clamp(18px, 3vw, 32px); }
+.exhibit.badge { background: #f2e9dd; border-color: #ead8c7; }
+figcaption { font-weight: 750; line-height: 1.35; }
+.bars { list-style: none; padding: 0; margin: 1.3rem 0 .45rem; }
+.bars li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: .45rem .75rem; margin-top: 1.15rem; }
+.bars strong { font-variant-numeric: tabular-nums; }
+.track { grid-column: 1 / -1; height: 11px; background: #cad8ca; }
+.track i { display: block; width: var(--value); height: 100%; background: var(--teal); }
+.badge .track { background: #e3d2c1; }
+.badge .track i { background: var(--rust); }
+.scale { display: flex; justify-content: space-between; font-size: .75rem; color: var(--muted); }
+.small { margin-top: 1rem; font-size: .86rem; color: var(--muted); line-height: 1.5; }
+.takeaways, footer { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(24px, 6vw, 80px); }
+.takeaways { padding-block: clamp(40px, 7vw, 83px); }
+.takeaways h2 { font-size: clamp(1.8rem, 3.3vw, 2.7rem); }
+footer { border-top: 1px solid var(--border); padding-block: 1.8rem 2.6rem; font-size: .9rem; }
+footer strong { color: var(--ink); }
+@media (max-width: 760px) {
+  .shell { width: calc(100% - 40px); }
+  .intro, .section { grid-template-columns: 1fr; }
+  .intro { padding-block: 40px 34px; }
+  .intro-copy { padding: 0; border-left: 0; }
+  .scope div { padding-inline: 10px; }
+}
+@media (max-width: 510px) {
+  .takeaways, footer { grid-template-columns: 1fr; }
+  .nav { font-size: .9rem; min-height: 62px; }
+  .scope dd { font-size: .82rem; }
+}

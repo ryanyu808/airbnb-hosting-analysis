@@ -1,0 +1,27 @@
+{
+  "bootstrap_reps": 500,
+  "bootstrap_seeds": {
+    "badge_active_activity": 20261128,
+    "badge_paired": 20261129,
+    "rating_paired": 20261130
+  },
+  "fixed_encoding_in_bootstrap": true,
+  "feature_order": [
+    "varying",
+    "coffee",
+    "lock",
+    "crib",
+    "sleep",
+    "entry",
+    "brewer"
+  ],
+  "features": {
+    "varying": "Date-varying minimum stay",
+    "coffee": "Coffee supplied",
+    "lock": "Smart lock",
+    "crib": "Travel crib always on site",
+    "sleep": "Shades + extra bedding",
+    "entry": "Private entrance + self check-in",
+    "brewer": "Coffee maker / espresso machine"
+  }
+}

@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Los Angeles-area Airbnb analytics study of listing amenities, guest ratings, and Superhost status.">
+  <meta property="og:title" content="Airbnb Amenities, Guest Ratings &amp; Superhost Status">
+  <meta property="og:description" content="43,781 listing records, 186,318 guest comments, and a field test proposal.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://ryanyu808.github.io/airbnb-hosting-analysis/airbnb-hosting-cover.png">
+  <title>Airbnb Amenities, Guest Ratings &amp; Superhost Status</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="shell nav" aria-label="Project links">
+      <a class="wordmark" href="./">LA Hosting Study</a>
+      <div>
+        <a href="#findings">Findings</a>
+        <a href="https://github.com/ryanyu808/airbnb-hosting-analysis">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+    <div class="shell intro">
+      <div class="intro-title">
+        <p class="eyebrow">LOS ANGELES AREA · SEPTEMBER 2026 SNAPSHOT</p>
+        <h1>Airbnb Amenities, Guest Ratings &amp; Superhost Status</h1>
+      </div>
+      <div class="intro-copy">
+        <p>Which hosting details are associated with higher guest ratings? We compared amenities across Los Angeles-area listings, then checked whether the same patterns held for Superhost status.</p>
+        <div class="actions">
+          <a class="button" href="airbnb-hosting-analysis.pdf">View slide deck <span aria-hidden="true">↗</span></a>
+          <a class="secondary" href="https://github.com/ryanyu808/airbnb-hosting-analysis/blob/main/METHODS.md">Methods and full results</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="findings" class="shell">
+    <dl class="scope" aria-label="Study scope">
+      <div><dt>43,781</dt><dd>Listing records</dd></div>
+      <div><dt>20,912</dt><dd>Distinct hosts</dd></div>
+      <div><dt>186,318</dt><dd>Recent guest comments</dd></div>
+    </dl>
+
+    <section class="section" aria-labelledby="rating-heading">
+      <div class="section-copy">
+        <p class="eyebrow">GUEST RATINGS</p>
+        <h2>Three amenities linked to higher ratings</h2>
+        <p>We used one listing per host and compared both outcomes on the same 6,539 hosts with sufficient review history. We used logistic regression to adjust for measured differences in the listings and hosts.</p>
+      </div>
+      <figure class="exhibit">
+        <figcaption>Adjusted difference in probability of a 4.8+ rating</figcaption>
+        <ul class="bars">
+          <li><span>Travel crib always on site</span><strong>+4.72 pp</strong><div class="track"><i style="--value:94.4%"></i></div></li>
+          <li><span>Coffee maker or espresso machine</span><strong>+3.42 pp</strong><div class="track"><i style="--value:68.4%"></i></div></li>
+          <li><span>Smart lock</span><strong>+2.94 pp</strong><div class="track"><i style="--value:58.8%"></i></div></li>
+        </ul>
+        <div class="scale" aria-hidden="true"><span>0 pp</span><span>5 pp</span></div>
+        <p class="small">Three examples from seven exploratory comparisons. The full results include 95% bootstrap intervals.</p>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="badge-heading">
+      <div class="section-copy">
+        <p class="eyebrow">SUPERHOST STATUS</p>
+        <h2>Review activity changed the badge comparison</h2>
+        <p>In the full sample, the smart-lock association shrank after we accounted for review activity. Among active hosts, the estimate was +1.86 points and the 95% interval spanned zero.</p>
+      </div>
+      <figure class="exhibit badge">
+        <figcaption>Smart lock and recorded Superhost status</figcaption>
+        <ul class="bars">
+          <li><span>Property, location, and host controls</span><strong>+7.80 pp</strong><div class="track"><i style="--value:78%"></i></div></li>
+          <li><span>Also accounting for review activity</span><strong>+2.17 pp</strong><div class="track"><i style="--value:21.7%"></i></div></li>
+        </ul>
+        <div class="scale" aria-hidden="true"><span>0 pp</span><span>10 pp</span></div>
+        <p class="small">Both rows use the same 20,912 hosts. Values are adjusted probability differences.</p>
+      </figure>
+    </section>
+
+    <section class="takeaways" aria-label="Guest feedback and proposed test">
+      <article>
+        <p class="eyebrow">GUEST COMMENTS</p>
+        <h2>What guests brought up</h2>
+        <p>Quiet-related phrases appeared more often in comments for Superhosts, at 17.12% versus 13.46% after weighting each host equally. Phrase matches include complaints and negations.</p>
+      </article>
+      <article>
+        <p class="eyebrow">PROPOSED FIELD TEST</p>
+        <h2>Would guests value a coffee setup?</h2>
+        <p>We proposed randomizing an immediate or delayed coffee-equipment offer among eligible hosts, then tracking setup reliability, guest experience, and cost per completed stay.</p>
+      </article>
+    </section>
+
+    <footer>
+      <p><strong>Project contributors</strong><br>Ryan Yu, Yifan Feng, Keyu Zhou, Valerie Wang, Ivy Shen, Peter Lyu, and Nikolaos Xoxakos</p>
+      <p><strong>Data source</strong><br>Team-supplied <a href="https://insideairbnb.com/get-the-data/#los-angeles">Inside Airbnb</a> exports. The results describe observational associations.</p>
+    </footer>
+  </main>
+</body>
+</html>

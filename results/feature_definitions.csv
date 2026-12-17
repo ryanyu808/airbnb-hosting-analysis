@@ -1,0 +1,8 @@
+Feature,Rule,Meaning
+varying,Calendar max(minimum_nights) > min(minimum_nights),"Records variation, not shorter stays or actual bookings"
+coffee,Exact amenity Coffee,Supplies; distinct from equipment
+lock,Exact amenity Smart lock,Distinct from self check-in
+crib,Exact Pack ’n play/Travel crib - always at the listing,Narrow always-on-site wording
+sleep,Room-darkening shades AND Extra pillows and blankets,Both labels required
+entry,Private entrance AND Self check-in,Both labels required
+brewer,"Substring coffee maker OR espresso machine, ignoring case",Includes branded equipment descriptions
